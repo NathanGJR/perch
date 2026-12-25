@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Perch, a small and fast browser for study and work</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A small, fast browser for the Mac. Ask about the page you’re reading, compare two sources side by side and keep every course or project in its own folder.">
+<meta name="theme-color" content="#b31b1b">
+<link rel="canonical" href="https://nathangjr.github.io/perch/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nathangjr.github.io/perch/">
+<meta property="og:title" content="Perch">
+<meta property="og:description" content="A small, fast browser for study and work, with a chat next to every page.">
+<meta property="og:image" content="https://nathangjr.github.io/perch/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Perch, a small, fast browser for study and work, with a library website open in it">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="top" data-color="#b31b1b">
+  <nav class="wide">
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 580 454" aria-hidden="true"><path id="bird" d="M8 446H224C362.1 446 474 334.1 474 196V188L572 140 462.6 86.3C432.9 19.7 354.9-10.2 288.3 19.4 263.2 30.6 242.3 49.3 228.3 72.9Z"/></svg>
+      Perch
+    </a>
+    <span class="links"><a href="#chat">Chat</a><a href="#skills">Prompts</a><a href="#tabs">Tabs</a><a href="#privacy">Privacy</a><a href="#download">Download</a></span>
+  </nav>
+
+  <div class="wide">
+    <h1><span>A</span> <span>small,</span> <span>fast</span> <span>browser</span> <span>for</span> <span>study</span> <span>and</span> <span>work</span></h1>
+    <div class="intro">
+      <p>Ask about the page you’re reading, compare two sources side by side and keep every course or project in its own folder. Perch is built for the Mac on WebKit, the engine in Safari, and the whole app is about 3&nbsp;MB.</p>
+      <div>
+        <a class="button" href="Perch-0.1.0.dmg" download>Download Perch</a>
+        <p class="small">Version <span class="version">0.1.0</span>, <span class="size">1.3 MB</span>. For macOS&nbsp;27 on Apple silicon.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="wide stage">
+    <div class="sites" role="radiogroup" aria-labelledby="pick">
+      <span id="pick">Pick a tab and Perch takes its color</span>
+      <input type="radio" name="site" id="nasa" data-color="#000000" aria-label="NASA">
+      <input type="radio" name="site" id="cornell" data-color="#b31b1b" aria-label="Cornell University Library" checked>
+      <input type="radio" name="site" id="todoist" data-color="#fefdfc" aria-label="Todoist">
+      <input type="radio" name="site" id="django" data-color="#0c4b33" aria-label="Django documentation">
+      <input type="radio" name="site" id="gutenberg" data-color="#7ebed0" aria-label="Project Gutenberg">
+      <input type="radio" name="site" id="govuk" data-color="#1d70b8" aria-label="GOV.UK">
+    </div>
+    <div class="frame">
+      <svg class="bird" viewBox="0 0 580 454" aria-hidden="true"><use href="#bird"/></svg>
+      <div class="window">
+        <img class="cornell" src="pictures/cornell.avif" width="2400" height="1520" alt="Perch with Cornell University Library open. The sidebar has four pinned sites, six tabs, and two folders named Moon essay and Q1 report. The address bar is the same red as the site.">
+        <img class="nasa" src="pictures/nasa.avif" width="2400" height="1520" alt="" decoding="async">
+        <img class="todoist" src="pictures/todoist.avif" width="2400" height="1520" alt="" decoding="async">
+        <img class="django" src="pictures/django.avif" width="2400" height="1520" alt="" decoding="async">
+        <img class="gutenberg" src="pictures/gutenberg.avif" width="2400" height="1520" alt="" decoding="async">
+        <img class="govuk" src="pictures/govuk.avif" width="2400" height="1520" alt="" decoding="async">
+        <div class="rows" aria-hidden="true">
+          <label for="nasa"></label><label for="cornell"></label><label for="todoist"></label><label for="django"></label><label for="gutenberg"></label><label for="govuk"></label>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="chat" data-color="#cfd0b4">
+    <div class="wide">
+      <div class="text">
+        <h2>Get through the reading</h2>
+        <p>Every tab has its own chat that reads the page beside it. Add PDFs, Word files and other open tabs, and ask about all of them together.</p>
+      </div>
+      <div class="bleed right">
+        <div class="shot" id="chat-picture"><img src="pictures/chat.avif" width="2120" height="1360" loading="lazy" alt="NASA’s page about how the Moon formed, with the chat beside it. Asked for three short points for an essay, it answers with the collision with Theia, the molten debris and the magma ocean."></div>
+      </div>
+      <dl class="three">
+        <div><dt>Answers on your Mac</dt><dd>These three points came from Apple’s on-device model. There’s nothing to sign up for, and nothing leaves your Mac. On a very long page, it reads the parts that fit your question.</dd></div>
+        <div><dt>Or from Claude</dt><dd>For long papers and harder questions, add your own API key and pick a Claude model.</dd></div>
+        <div><dt>Into your draft</dt><dd>Click a text box on the page, then choose Insert under an answer. Perch types it in for you.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="split" data-color="#14352b">
+    <div class="wide">
+      <div class="text">
+        <h2>Two sources, one chat</h2>
+        <p>Put two papers, two suppliers or two frameworks side by side with <kbd>⌥⌘\</kbd> and ask about both at once. One click separates them again.</p>
+      </div>
+      <div class="bleed">
+        <div class="shot" id="split-picture"><img src="pictures/split.avif" width="2880" height="1460" loading="lazy" alt="Ruby on Rails and Django side by side, with one chat titled Both pages that explains what each one is for"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" data-color="#bccbd5">
+    <div class="wide">
+      <div class="text">
+        <h2>Save the prompts you&nbsp;repeat</h2>
+        <p>Here, one click on Find to-dos pulled four deadlines out of a page about company accounts. It comes with Perch, and you can add your own.</p>
+      </div>
+      <div class="bleed right">
+        <div class="shot" id="skill-picture"><img src="pictures/todo.avif" width="2120" height="1360" loading="lazy" alt="A GOV.UK page with a table of deadlines for company accounts and tax returns. The chat beside it lists the same four deadlines under Find to-dos."></div>
+      </div>
+      <div class="uses">
+        <div>
+          <h3>For study</h3>
+          <dl>
+            <div><dt>Explain simply</dt><dd>Explain this in plain language, as if I’m new to the topic.</dd></div>
+            <div><dt>Find to-dos</dt><dd>List all dates, deadlines and things I need to do.</dd></div>
+            <div><dt class="own">Quiz me</dt><dd>Write three short quiz questions about this page, without the answers.</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h3>For work</h3>
+          <dl>
+            <div><dt>Summarize</dt><dd>Summarize this in a few short bullet points.</dd></div>
+            <div><dt>Draft a reply</dt><dd>Draft a short, friendly reply to the message on this page.</dd></div>
+            <div><dt class="own">Team update</dt><dd>Turn this page into a <span class="whole">three-line</span> update for my team.</dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="note">The solid ones come with Perch, and the outlined ones are examples of what you could add. <span class="whole">Type <kbd>/</kbd></span> in the chat to pick one, or its name in the address bar.</p>
+    </div>
+  </section>
+
+  <section id="tabs" data-color="#1b2c4f">
+    <div class="wide">
+      <div class="text">
+        <h2>A folder for every course and&nbsp;project</h2>
+        <p>Press <kbd>⌥⌘N</kbd> to start one with the tab you’re on. Links you open from a page are grouped with it, so the research for an essay stays together.</p>
+      </div>
+      <div class="both">
+        <div class="side"><img src="pictures/side.avif" width="490" height="1072" loading="lazy" alt="The sidebar: four pinned sites in a row, six tabs, an open folder named Moon essay with two tabs in it, and a closed folder named Q1 report"></div>
+        <div>
+          <div class="bleed">
+            <div class="strip"><img src="pictures/top.avif" width="2400" height="440" loading="lazy" alt="The same tabs and folders across the top of the window. The open tab is as red as its page."></div>
+          </div>
+          <dl>
+            <div><dt>Pinned sites</dt><dd>Your calendar, your course page and your inbox stay in a row of icons.</dd></div>
+            <div><dt>Side or top</dt><dd>Keep tabs in a sidebar or across the top. Press <kbd>⌥⌘S</kbd> to switch.</dd></div>
+            <div><dt>Light on memory</dt><dd>Tabs you haven’t used for a while are unloaded, and pick up where you left off.</dd></div>
+            <div><dt>Quick to search</dt><dd>Press <kbd>⇧⌘A</kbd> to find an open tab, a bookmark or a page from your history.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rest" data-color="#d9b59b">
+    <div class="wide rest">
+    <h2>And the rest of a&nbsp;browser</h2>
+    <dl>
+      <div><dt>Ad blocking</dt><dd>Ads and trackers are blocked from the start. Cookie banners can go too.</dd></div>
+      <div><dt>Passkeys</dt><dd>Sign in with Touch ID on sites that support it.</dd></div>
+      <div><dt>Extensions</dt><dd>Add Safari extensions. Some made for Chrome and Firefox work too.</dd></div>
+    </dl>
+    </div>
+  </section>
+</main>
+
+<footer data-color="#421520">
+  <section class="wide private" id="privacy">
+    <h2>No account, no&nbsp;tracking</h2>
+    <div>
+      <p>Perch has no analytics and no server of its own. Your tabs, history and chats stay on your Mac. Besides the sites you visit, it contacts:</p>
+      <ul>
+        <li><b>Your search engine</b>, for suggestions as you type. You can turn this off.</li>
+        <li><b>Anthropic</b>, with your question and what you attach, only if you choose a Claude model.</li>
+        <li><b>EasyList and Fanboy</b>, to update the block lists.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="wide get" id="download">
+    <div class="icon">
+      <svg class="bird" viewBox="0 0 580 454" aria-hidden="true"><use href="#bird"/></svg>
+    </div>
+    <div>
+      <h2>Get Perch</h2>
+      <a class="button" href="Perch-0.1.0.dmg" download>Download Perch</a>
+      <p class="small">Version <span class="version">0.1.0</span>, <span class="size">1.3 MB</span>. For macOS&nbsp;27 on Apple silicon.</p>
+    </div>
+    <div>
+      <ol>
+        <li>Download Perch, open the file and drag the app to Applications.</li>
+        <li>Open Perch.</li>
+        <li id="unsigned">macOS will say it can’t check the app, because this version isn’t notarized by Apple. To open it anyway, go to System Settings, then Privacy &amp; Security, and choose Open Anyway.</li>
+      </ol>
+      <details><summary>Checksum</summary><p class="small">SHA-256 <code id="checksum">9763ad108f1e3951f2b3e16e52ef3e4d628dc08cd83d4a2a31582841b4578b67</code></p></details>
+    </div>
+  </section>
+  <p class="wide small end">The websites in the pictures belong to their owners and aren’t connected to Perch. This page sets no cookies and loads nothing from other sites.</p>
+</footer>
+
+<script>
+'use strict'
+
+const header = document.getElementById('top')
+const sites = [...document.getElementsByName('site')]
+const hasMotion = !matchMedia('(prefers-reduced-motion: reduce)').matches
+
+// The browser's own bar takes the color of whatever is at the top of the screen.
+const bar = document.querySelector('[name=theme-color]')
+const parts = [...document.querySelectorAll('header, main > section, footer')].reverse()
+const color = () => {
+  const part = parts.find(part => part.getBoundingClientRect().top <= 1) ?? header
+  if (bar.content !== part.dataset.color) bar.content = part.dataset.color
+}
+addEventListener('scroll', color, { passive: true })
+addEventListener('resize', color)
+
+// Picking a site: its color spreads from the tab that was picked, over words and picture alike.
+// The new look grows in a copy on top. Until it's done, the page under it keeps the old one.
+let current = sites.find(site => site.checked), tapped = null, finish = null
+const look = () => ['--back', '--ink'].map(name => [name, getComputedStyle(header).getPropertyValue(name)])
+let shown = look()
+
+const flightsOf = bird => bird.getAnimations({ subtree: true }).filter(move => move instanceof CSSAnimation)
+
+const spread = (from, before, after) => {
+  finish?.()
+  const area = header.getBoundingClientRect(), start = from.getBoundingClientRect()
+  const x = start.x + start.width / 2 - area.x, y = start.y + start.height / 2 - area.y
+  const reach = Math.hypot(Math.max(x, area.width - x), Math.max(y, area.height - y))
+  const copy = document.createElement('div'), old = header.querySelector(`.window .${before.id}`), next = look()
+  copy.className = 'spread'
+  copy.inert = true
+  copy.append(...[...header.children].map(child => child.cloneNode(true)))
+  // A bird in mid-air is copied in mid-air.
+  const flights = new Map(flightsOf(header.querySelector('.bird')).map(flight => [flight.animationName, flight.currentTime]))
+  for (const input of copy.querySelectorAll('input')) input.removeAttribute('name')
+  for (const image of copy.querySelectorAll('img')) image.decoding = 'sync' // so the new picture is there from the first frame
+  for (const [name, value] of next) copy.style.setProperty(name, value)
+  for (const [name, value] of shown) document.documentElement.style.setProperty(name, value)
+  old.style.cssText = 'opacity: 1; z-index: 1'
+  header.append(copy)
+  for (const flight of flightsOf(copy.querySelector('.bird'))) flights.has(flight.animationName) ? flight.currentTime = flights.get(flight.animationName) : flight.finish()
+  const growth = copy.animate({ clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${reach}px at ${x}px ${y}px)`] }, { duration: 1100, easing: 'cubic-bezier(0.45, 0, 0.25, 1)' })
+  growth.onfinish = finish = () => {
+    finish = growth.onfinish = null
+    copy.remove()
+    document.documentElement.style.cssText = old.style.cssText = ''
+    // Announced only now, so a browser that looks at the page finds this color there.
+    header.dataset.color = after.dataset.color
+    color()
+  }
+  shown = next
+}
+
+const pick = () => {
+  const before = current, from = tapped ?? sites.find(site => site.checked)
+  current = sites.find(site => site.checked)
+  tapped = null
+  if (hasMotion && before !== current) return spread(from, before, current)
+  header.dataset.color = current.dataset.color
+  color()
+}
+header.addEventListener('change', pick)
+header.querySelector('.rows').addEventListener('click', event => { tapped = event.target.closest('label') })
+pick()
+
+// Shows each site once, until the visitor takes over.
+let index = sites.indexOf(current), left = sites.length
+const timer = setInterval(() => {
+  if (document.hidden || scrollY > innerHeight) return
+  index = (index + 1) % sites.length
+  sites[index].checked = true
+  pick()
+  if (!--left) stop()
+}, 4200)
+const stop = () => clearInterval(timer)
+for (const event of ['pointerdown', 'keydown']) addEventListener(event, stop)
+header.querySelector('.stage').addEventListener('pointerenter', stop)
+if (!hasMotion) stop()
+
+// The pictures act out what they show. Each part is a piece of the picture itself, over a patch that hides it until then.
+// Places are in the picture's own pixels: left, top, width, height.
+const out = 'cubic-bezier(0.2, 0.7, 0.2, 1)'
+
+const stage = frame => {
+  const image = frame.querySelector('img'), width = +image.getAttribute('width'), height = +image.getAttribute('height')
+  const across = n => `${n / width * 100}%`, down = n => `${n / height * 100}%`, added = [], moves = []
+  const inset = ([x, y, w, h]) => `inset(${down(y)} ${across(width - x - w)} ${down(height - y - h)} ${across(x)})`
+  const add = part => { added.push(part); frame.append(part); return part }
+  return {
+    patch([x, y, w, h], background) {
+      Object.assign(add(document.createElement('i')).style, { left: across(x), top: down(y), width: across(w), height: down(h), background })
+    },
+    piece(place, frames, timing, origin = [place[0] + place[2] / 2, place[1] + place[3] / 2]) {
+      const part = add(image.cloneNode())
+      part.alt = ''
+      part.loading = 'eager'
+      Object.assign(part.style, { clipPath: inset(place), transformOrigin: `${across(origin[0])} ${down(origin[1])}` })
+      if (frames) moves.push(part.animate(frames, { easing: out, fill: 'backwards', ...timing }))
+    },
+    /** Uncovers a place from one edge, the way text arrives. */
+    write(place, side, timing) {
+      const [x, y, w, h] = place
+      this.piece(place, { clipPath: [inset(side === 'left' ? [x, y, 0, h] : [x, y, w, 0]), inset(place)] }, { easing: 'linear', ...timing })
+    },
+    hold() { for (const move of moves) move.pause() },
+    /** Plays the scene, then leaves just the picture. */
+    async play() {
+      for (const move of moves) move.play()
+      await Promise.allSettled(moves.map(move => move.finished))
+      for (const part of added) part.remove()
+    },
+  }
+}
+
+const answer = (scene, question, corner, lines, buttons) => {
+  scene.patch([1370, 98, 730, buttons + 72 - 98], '#242426')
+  scene.piece(question, { opacity: [0, 1], translate: ['0 0.8%', '0 0'] }, { duration: 600, delay: 700 }, corner)
+  let delay = 1450
+  for (const [y, end] of lines) {
+    const duration = (end - 1380) / 2.4
+    scene.write([1380, y, end - 1380, 40], 'left', { duration, delay })
+    delay += duration + 25
+  }
+  scene.piece([1370, buttons, 340, 68], { opacity: [0, 1] }, { duration: 300, delay })
+}
+
+const scenes = {
+  // The question appears, the answer is written line by line, then its buttons appear.
+  'chat-picture'(scene) {
+    answer(scene, [1440, 98, 660, 160], [2086, 246], [[286, 2044], [326, 2021], [366, 1549], [410, 2061], [450, 1994], [490, 1562], [534, 2037], [574, 2079], [614, 1512], [657, 2062], [697, 1759]], 742)
+  },
+  'skill-picture'(scene) {
+    answer(scene, [1700, 98, 400, 124], [2086, 212], [[252, 1776], [306, 2030], [346, 1742], [390, 2054], [430, 2032], [474, 2048], [514, 1939], [554, 1698], [598, 2047], [638, 1983]], 690)
+  },
+  'split-picture'(scene) {
+    scene.patch([4, 90, 2112, 1366], '#191919')
+    scene.piece([4, 90, 1054, 1366], { translate: ['-37% 0', '0 0'] }, { duration: 1000, delay: 350 })
+    scene.piece([1062, 90, 1054, 1366], { translate: ['37% 0', '0 0'] }, { duration: 1000, delay: 550 })
+    scene.piece([2117, 0, 763, 1460])
+    scene.patch([2126, 98, 744, 850], '#242426')
+    scene.piece([2190, 98, 670, 194], { opacity: [0, 1], translate: ['0 0.8%', '0 0'] }, { duration: 600, delay: 1500 }, [2846, 286])
+    scene.write([2126, 316, 744, 632], 'top', { duration: 1500, delay: 2100 })
+  },
+  side(scene) {
+    scene.patch([4, 188, 482, 880], '#191919')
+    for (let row = 0; row < 11; row++) scene.piece([4, 188 + row * 80, 482, 80], { opacity: [0, 1], translate: ['-5% 0', '0 0'] }, { duration: 650, delay: 350 + row * 70 })
+  },
+  strip(scene) {
+    scene.patch([180, 6, 2014, 74], '#1a1a1a')
+    const tabs = [[182, 266], [266, 350], [350, 434], [434, 522], [522, 722], [722, 918], [918, 1114], [1114, 1310], [1310, 1506], [1506, 1702], [1702, 1962], [1962, 2192]]
+    tabs.forEach(([from, to], i) => scene.piece([from, 6, to - from, 74], { opacity: [0, 1], translate: ['-1.2% 0', '0 0'] }, { duration: 600, delay: 450 + i * 70 }))
+  },
+}
+
+// Things arrive when they're scrolled to. Without motion, or without this script, they're simply there.
+if (hasMotion && 'IntersectionObserver' in window) {
+  const arrive = new IntersectionObserver(entries => {
+    let turn = 0
+    for (const { target, intersectionRatio } of entries) {
+      if (intersectionRatio < 0.29) continue
+      arrive.unobserve(target)
+      target.style.setProperty('--turn', turn++)
+      target.classList.replace('wait', 'here')
+      target.scene?.play()
+    }
+  }, { threshold: 0.3 })
+
+  // Headings come word by word.
+  for (const heading of document.querySelectorAll('h2')) {
+    heading.replaceChildren(...heading.textContent.split(/( +)/).map((word, i) => {
+      if (i % 2) return word
+      const span = document.createElement('span')
+      span.style.setProperty('--word', i / 2)
+      span.append(word)
+      return span
+    }))
+  }
+  for (const target of document.querySelectorAll('h2, h3, .text p, .private p, .note, .bleed, .side, dl > div, footer li, .icon')) {
+    target.classList.add('wait')
+    arrive.observe(target)
+  }
+  for (const frame of document.querySelectorAll('.shot, .side, .strip')) {
+    const image = frame.querySelector('img'), target = frame.closest('.wait')
+    const prepare = () => {
+      if (!target.classList.contains('wait')) return
+      scenes[frame.id || frame.className.split(' ')[0]](target.scene = stage(frame))
+      target.scene.hold()
+    }
+    image.complete ? prepare() : image.addEventListener('load', prepare, { once: true })
+  }
+}
+</script>
+</body>
+</html>
