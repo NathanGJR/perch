@@ -35,8 +35,8 @@
     <div class="intro">
       <p>Ask about the page you’re reading, compare two sources side by side and keep every course or project in its own folder. Perch is built for the Mac on WebKit, the engine in Safari, and the whole app is about 3&nbsp;MB.</p>
       <div>
-        <a class="button" href="Perch-0.3.0.dmg" download>Download Perch</a>
-        <p class="small">Version <span class="version">0.3.0</span>, <span class="size">1.4 MB</span>. For macOS&nbsp;27 on Apple silicon.</p>
+        <a class="button" href="Perch-0.3.1.dmg" download>Download Perch</a>
+        <p class="small">Version <span class="version">0.3.1</span>, <span class="size">1.4 MB</span>. For macOS&nbsp;27 on Apple silicon.</p>
       </div>
     </div>
   </div>
@@ -174,6 +174,7 @@
         <li><b>Your search engine</b>, for suggestions as you type. You can turn this off.</li>
         <li><b>Anthropic</b>, with your question and what you attach, only if you choose a Claude model.</li>
         <li><b>EasyList and Fanboy</b>, to update the block lists.</li>
+        <li><b>This website</b>, once a day, to see if there’s a new version. Nothing about you is sent, and you can turn it off.</li>
         <li><b>Apple’s or Google’s passkey relay</b>, only when you sign in with your phone. It can’t read what passes through.</li>
       </ul>
     </div>
@@ -184,8 +185,8 @@
     </div>
     <div>
       <h2>Get Perch</h2>
-      <a class="button" href="Perch-0.3.0.dmg" download>Download Perch</a>
-      <p class="small">Version <span class="version">0.3.0</span>, <span class="size">1.4 MB</span>. For macOS&nbsp;27 on Apple silicon.</p>
+      <a class="button" href="Perch-0.3.1.dmg" download>Download Perch</a>
+      <p class="small">Version <span class="version">0.3.1</span>, <span class="size">1.4 MB</span>. For macOS&nbsp;27 on Apple silicon.</p>
     </div>
     <div>
       <ol>
@@ -193,7 +194,8 @@
         <li>Open Perch.</li>
         <li id="unsigned">macOS will say it can’t check the app, because this version isn’t notarized by Apple. To open it anyway, go to System Settings, then Privacy &amp; Security, and choose Open Anyway.</li>
       </ol>
-      <details><summary>Checksum</summary><p class="small">SHA-256 <code id="checksum">2a4017c8da88dab4cd54fb5eb51471a9fdecd0724d66721c08a469e63154e80a</code></p></details>
+      <p class="small">Updating? Quit Perch before you drag the new one over, then choose Replace. Your tabs, history and chats stay.</p>
+      <details><summary>Checksum</summary><p class="small">SHA-256 <code id="checksum">0f533ea2b9a2e0ec0057fb3ce91aab3fa883620a1270c19907a5b3ba8d4fa3ce</code></p></details>
     </div>
   </section>
   <p class="wide small end">The websites in the pictures belong to their owners and aren’t connected to Perch. This page sets no cookies and loads nothing from other sites.</p>
@@ -201,6 +203,16 @@
 
 <script>
 'use strict'
+
+// An older Perch is offered the update. Since 0.3.1 Perch tells this page its version. Before that it only shows that it's Perch.
+const newest = document.querySelector('.version').textContent
+const mine = document.documentElement.dataset.perch ?? (window.webkit?.messageHandlers?.perchPasskeys ? '0' : newest)
+if (mine.localeCompare(newest, 'en', { numeric: true }) < 0) {
+  for (const button of document.querySelectorAll('.button[download]')) {
+    button.textContent = 'Update Perch'
+    button.nextElementSibling.firstChild.data = `You have ${mine === '0' ? 'an older version' : mine}. The newest is `
+  }
+}
 
 const header = document.getElementById('top')
 const sites = [...document.getElementsByName('site')]
